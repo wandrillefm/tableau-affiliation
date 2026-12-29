@@ -1,0 +1,63 @@
+{
+  "nom": "Affiliation",
+  "sous_titre": "SEO",
+  "devise": "EUR",
+  "objectif_mensuel": null,
+  "depot": "https://github.com/wandrillefm/tableau-affiliation",
+  "sites": [
+    {
+      "id": "lechoixcuisine",
+      "nom": "LeChoixCuisine",
+      "url": "https://lechoixcuisine.fr",
+      "tag_amazon": ""
+    },
+    {
+      "id": "beau-service",
+      "nom": "Le Beau Service",
+      "url": "https://wandrillefm.github.io/beau-service/",
+      "tag_amazon": ""
+    },
+    {
+      "id": "lechoixtable",
+      "nom": "LeChoixTable",
+      "url": "https://wandrillefm.github.io/lechoixtable/",
+      "tag_amazon": ""
+    },
+    {
+      "id": "lechoixvoyage",
+      "nom": "LeChoixVoyage",
+      "url": "https://wandrillefm.github.io/lechoixvoyage/",
+      "tag_amazon": ""
+    },
+    {
+      "id": "cote",
+      "nom": "Cote",
+      "url": "https://wandrillefm.github.io/cote/",
+      "tag_amazon": ""
+    },
+    {
+      "id": "partance",
+      "nom": "Partance",
+      "url": "https://wandrillefm.github.io/partance/",
+      "tag_amazon": ""
+    },
+    {
+      "id": "en-cabine",
+      "nom": "En cabine",
+      "url": "https://www.en-cabine.fr/",
+      "tag_amazon": ""
+    },
+    {
+      "id": "cosim",
+      "nom": "Cosim",
+      "url": "https://www.co-sim.fr/",
+      "tag_amazon": ""
+    },
+    {
+      "id": "dans-la-poche",
+      "nom": "Dans la poche",
+      "url": "https://www.dans-la-poche.fr/",
+      "tag_amazon": ""
+    }
+  ]
+}
