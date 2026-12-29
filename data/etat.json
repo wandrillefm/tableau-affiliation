@@ -1,0 +1,11 @@
+{
+  "maj": null,
+  "sources": [
+    { "id": "search-console", "nom": "Google Search Console", "etat": "a_connecter", "date": null, "detail": "Clics, impressions, positions, indexation" },
+    { "id": "amazon", "nom": "Amazon Partenaires", "etat": "a_connecter", "date": null, "detail": "Clics, ventes et commissions par identifiant de suivi" },
+    { "id": "sites", "nom": "Contrôle des sites", "etat": "a_connecter", "date": null, "detail": "Disponibilité, liens morts, pages sans lien affilié" }
+  ],
+  "sites": {},
+  "alertes": [],
+  "journal": []
+}
